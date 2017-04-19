@@ -5,3 +5,4 @@
   * Containers
   * Actions (esp async)
   * Reducers
+  * Tests
